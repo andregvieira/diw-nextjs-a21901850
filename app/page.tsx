@@ -1,6 +1,6 @@
 import MagiaDoJSX from "@/components/MagiaDoJSX/MagiaDoJSX";
 
-export default function Page() {
+export default function HomePage() {
   return (
     <div>
       <h2>Interfaces Modernas</h2>
