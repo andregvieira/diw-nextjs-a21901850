@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ContadorPersonalizado from "@/components/ContadorPersonalizado/ContadorPersonalizado";
 
 interface TecnologiaCardProps {
   index: number;
@@ -22,6 +23,7 @@ export default function TecnologiaCard({ index, title, image, rating }: Tecnolog
         {"★".repeat(rating)}
         {"☆".repeat(5 - rating)}
       </p>
+      <ContadorPersonalizado title={title} />
     </article>
   );
 }

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ContadorPersonalizado from "@/components/ContadorPersonalizado/ContadorPersonalizado";
 
 interface TecnologiaDetailsCardProps {
   title: string;
@@ -22,6 +23,7 @@ export default function TecnologiaDetailsCard({
         {"★".repeat(rating)}
         {"☆".repeat(5 - rating)}
       </p>
+      <ContadorPersonalizado title={title} />
     </article>
   );
 }
