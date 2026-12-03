@@ -5,7 +5,7 @@ import Relogio from "@/components/Relogio/Relogio";
 
 export const metadata: Metadata = {
   title: "React & Next.js",
-  description: "Lab 10 de DIW - App em React e Next.js",
+  description: "Lab 11 de DIW - App em React e Next.js",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -23,6 +23,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link href="/tecnologias">Tecnologias</Link>
             <Link href="/contador">Contador</Link>
             <Link href="/input">Input</Link>
+            <Link href="/produtos">Produtos</Link>
           </nav>
         </header>
 
