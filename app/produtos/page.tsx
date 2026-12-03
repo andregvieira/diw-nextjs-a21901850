@@ -20,6 +20,7 @@ export default function ProdutosPage() {
   const [cart, setCart] = useState<Product[]>([]);
   const [estudante, setEstudante] = useState(false);
   const [cupao, setCupao] = useState("");
+  const [nome, setNome] = useState("");
   const [resposta, setResposta] = useState("");
 
   const { data, error, isLoading } = useSWR<Product[]>(
@@ -66,7 +67,7 @@ export default function ProdutosPage() {
       method: "POST",
       body: JSON.stringify({
         products: cart.map((product) => product.id),
-        name: "",
+        name: nome,
         student: estudante,
         coupon: cupao,
       }),
@@ -147,6 +148,13 @@ export default function ProdutosPage() {
       <p className="mt-4 font-bold">Total: {total.toFixed(2)} €</p>
 
       <div className="mt-4 flex flex-col gap-2">
+        <input
+          type="text"
+          placeholder="O seu nome"
+          value={nome}
+          onChange={(e) => setNome(e.target.value)}
+          className="rounded bg-white px-3 py-2"
+        />
         <label>
           <input
             type="checkbox"
