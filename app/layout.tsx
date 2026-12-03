@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import Relogio from "@/components/Relogio/Relogio";
 
 export const metadata: Metadata = {
   title: "React & Next.js",
-  description: "Lab 9 de DIW - App em React e Next.js",
+  description: "Lab 10 de DIW - App em React e Next.js",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -29,7 +30,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
 
-        <footer>DIW {data.getFullYear()}</footer>
+        <footer>
+          DIW {data.getFullYear()} · <Relogio />
+        </footer>
       </body>
     </html>
   );
